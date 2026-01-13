@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Focus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Focus Timer</h1>
+            <div class="mode-indicator" id="mode-text">Work Time</div>
+        </header>
+
+        <main>
+            <div class="timer-display">
+                <svg class="progress-ring" width="300" height="300">
+                    <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.1)" stroke-width="12" fill="transparent" r="140" cx="150" cy="150" />
+                    <circle class="progress-ring__circle" id="progress-ring" stroke="var(--primary-color)" stroke-width="12" fill="transparent" r="140" cx="150" cy="150" />
+                </svg>
+                <div class="time-text" id="time-display">25:00</div>
+            </div>
+
+            <div class="controls">
+                <button id="start-btn" class="btn primary">Start Focus</button>
+                <button id="reset-btn" class="btn secondary">Reset</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Stay productive. Take breaks.</p>
+        </footer>
+    </div>
+    <audio id="alarm-sound" src="https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3" preload="auto"></audio>
+    <script src="main.js"></script>
+</body>
+</html>
